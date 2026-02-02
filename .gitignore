@@ -1,0 +1,6 @@
+*.csv
+*.pcap
+processing_log.txt
+nohup.out
+__pycache__/
+.env
